@@ -1,0 +1,384 @@
+ [
+      {
+        "id": 1,
+        "code": "NK-AF1-001",
+        "name": "کتانی نایک Air Force 1",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nike-airforce1-1.jpg",
+          "https://example.com/images/nike-airforce1-2.jpg",
+          "https://example.com/images/nike-airforce1-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43, 44],
+        "colors": ["سفید", "مشکی", "قرمز"],
+        "stock": 15,
+        "material_upper": "چرم مصنوعی",
+        "material_outsole": "لاستیک",
+        "price": 3200000,
+        "discount_price": 2890000,
+        "category": ["کتانی", "نایک", "مردانه"]
+      },
+      {
+        "id": 2,
+        "code": "AD-UB22-002",
+        "name": "کتانی آدیداس Ultraboost 22",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/adidas-ultraboost22-1.jpg",
+          "https://example.com/images/adidas-ultraboost22-2.jpg",
+          "https://example.com/images/adidas-ultraboost22-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41],
+        "colors": ["سفید", "صورتی", "مشکی"],
+        "stock": 10,
+        "material_upper": "پارچه مش تنفسی",
+        "material_outsole": "پلی‌یورتان",
+        "price": 4100000,
+        "discount_price": 3790000,
+        "category": ["کتانی", "آدیداس", "زنانه"]
+      },
+      {
+        "id": 3,
+        "code": "PM-RSX-003",
+        "name": "کفش ورزشی پوما RS-X",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/puma-rsx-1.jpg",
+          "https://example.com/images/puma-rsx-2.jpg",
+          "https://example.com/images/puma-rsx-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42],
+        "colors": ["مشکی", "سفید", "آبی"],
+        "stock": 20,
+        "material_upper": "چرم و پارچه",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 2800000,
+        "discount_price": 2550000,
+        "category": ["کفش ورزشی", "پوما", "یونیسکس"]
+      },
+      {
+        "id": 4,
+        "code": "RB-CL85-004",
+        "name": "کتانی ریباک Classic Leather",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/reebok-classic-1.jpg",
+          "https://example.com/images/reebok-classic-2.jpg",
+          "https://example.com/images/reebok-classic-3.jpg"
+        ],
+        "sizes": [37, 38, 39, 40, 41, 42],
+        "colors": ["سفید", "مشکی", "خاکستری"],
+        "stock": 18,
+        "material_upper": "چرم طبیعی",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 2500000,
+        "discount_price": 2290000,
+        "category": ["کتانی", "ریباک", "مردانه"]
+      },
+      {
+        "id": 5,
+        "code": "NK-AM90-005",
+        "name": "کتونی نایک Air Max 90",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nike-airmax90-1.jpg",
+          "https://example.com/images/nike-airmax90-2.jpg",
+          "https://example.com/images/nike-airmax90-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43],
+        "colors": ["سفید", "مشکی", "قرمز"],
+        "stock": 12,
+        "material_upper": "چرم مصنوعی",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 3600000,
+        "discount_price": 3350000,
+        "category": ["کتونی", "نایک", "یونیسکس"]
+      },
+      {
+        "id": 6,
+        "code": "AD-SS-006",
+        "name": "کتانی آدیداس Stan Smith",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/adidas-stansmith-1.jpg",
+          "https://example.com/images/adidas-stansmith-2.jpg",
+          "https://example.com/images/adidas-stansmith-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41, 42],
+        "colors": ["سفید", "سبز", "مشکی"],
+        "stock": 22,
+        "material_upper": "چرم طبیعی",
+        "material_outsole": "لاستیک",
+        "price": 2700000,
+        "discount_price": 2490000,
+        "category": ["کتانی", "آدیداس", "مردانه"]
+      },
+      {
+        "id": 7,
+        "code": "PM-SC-007",
+        "name": "کتانی پوما Suede Classic",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/puma-suede-1.jpg",
+          "https://example.com/images/puma-suede-2.jpg",
+          "https://example.com/images/puma-suede-3.jpg"
+        ],
+        "sizes": [37, 38, 39, 40, 41],
+        "colors": ["مشکی", "سفید", "قرمز"],
+        "stock": 14,
+        "material_upper": "جیر و پارچه",
+        "material_outsole": "لاستیک",
+        "price": 2300000,
+        "discount_price": 2100000,
+        "category": ["کتانی", "پوما", "زنانه"]
+      },
+      {
+        "id": 8,
+        "code": "NB-574-008",
+        "name": "کتانی نیوبالانس 574",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nb-574-1.jpg",
+          "https://example.com/images/nb-574-2.jpg",
+          "https://example.com/images/nb-574-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41, 42],
+        "colors": ["خاکستری", "سفید", "آبی"],
+        "stock": 9,
+        "material_upper": "چرم و مش",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 2900000,
+        "discount_price": 2650000,
+        "category": ["کتانی", "نیو بالانس", "یونیسکس"]
+      },
+      {
+        "id": 9,
+        "code": "AS-GK28-009",
+        "name": "کتانی اسیکس Gel-Kayano 28",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/asics-gelkayano28-1.jpg",
+          "https://example.com/images/asics-gelkayano28-2.jpg",
+          "https://example.com/images/asics-gelkayano28-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43],
+        "colors": ["مشکی", "سفید", "قرمز"],
+        "stock": 7,
+        "material_upper": "پارچه مش",
+        "material_outsole": "لاستیک نرم",
+        "price": 4200000,
+        "discount_price": 3950000,
+        "category": ["کتانی", "اسیکس", "مردانه"]
+      },
+      {
+        "id": 10,
+        "code": "NK-DL-010",
+        "name": "کتانی نایک Dunk Low",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nike-dunklow-1.jpg",
+          "https://example.com/images/nike-dunklow-2.jpg",
+          "https://example.com/images/nike-dunklow-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43],
+        "colors": ["سفید", "آبی", "قرمز"],
+        "stock": 16,
+        "material_upper": "چرم مصنوعی و مش",
+        "material_outsole": "لاستیک",
+        "price": 3400000,
+        "discount_price": 3150000,
+        "category": ["کتانی", "نایک", "یونیسکس"]
+      },
+      {
+        "id": 11,
+        "code": "AD-Y350-011",
+        "name": "کتانی آدیداس Yeezy 350 V2",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/adidas-yeezy350-1.jpg",
+          "https://example.com/images/adidas-yeezy350-2.jpg",
+          "https://example.com/images/adidas-yeezy350-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42],
+        "colors": ["خاکستری", "سفید", "مشکی"],
+        "stock": 6,
+        "material_upper": "پارچه کشی",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 5600000,
+        "discount_price": 5290000,
+        "category": ["کتانی", "آدیداس", "یونیسکس"]
+      },
+      {
+        "id": 12,
+        "code": "PM-FR-012",
+        "name": "کتانی پوما Future Rider",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/puma-futurerider-1.jpg",
+          "https://example.com/images/puma-futurerider-2.jpg",
+          "https://example.com/images/puma-futurerider-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41],
+        "colors": ["سفید", "مشکی", "آبی"],
+        "stock": 11,
+        "material_upper": "چرم و مش",
+        "material_outsole": "لاستیک",
+        "price": 2400000,
+        "discount_price": 2190000,
+        "category": ["کتانی", "پوما", "زنانه"]
+      },
+      {
+        "id": 13,
+        "code": "RB-CLC85-013",
+        "name": "کتانی ریباک Club C 85",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/reebok-clubc85-1.jpg",
+          "https://example.com/images/reebok-clubc85-2.jpg",
+          "https://example.com/images/reebok-clubc85-3.jpg"
+        ],
+        "sizes": [37, 38, 39, 40, 41],
+        "colors": ["سفید", "مشکی", "قرمز"],
+        "stock": 13,
+        "material_upper": "چرم مصنوعی",
+        "material_outsole": "لاستیک",
+        "price": 2600000,
+        "discount_price": 2390000,
+        "category": ["کتانی", "ریباک", "یونیسکس"]
+      },
+      {
+        "id": 14,
+        "code": "NB-997H-014",
+        "name": "کتانی نیوبالانس 997H",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nb-997h-1.jpg",
+          "https://example.com/images/nb-997h-2.jpg",
+          "https://example.com/images/nb-997h-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43],
+        "colors": ["خاکستری", "سفید", "آبی"],
+        "stock": 17,
+        "material_upper": "چرم و مش",
+        "material_outsole": "لاستیک",
+        "price": 3100000,
+        "discount_price": 2850000,
+        "category": ["کتانی", "نیو بالانس", "مردانه"]
+      },
+      {
+        "id": 15,
+        "code": "AS-GL3-015",
+        "name": "کتانی اسیکس Gel-Lyte III",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/asics-gellyte3-1.jpg",
+          "https://example.com/images/asics-gellyte3-2.jpg",
+          "https://example.com/images/asics-gellyte3-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42],
+        "colors": ["سفید", "مشکی", "قرمز"],
+        "stock": 8,
+        "material_upper": "پارچه مش",
+        "material_outsole": "لاستیک",
+        "price": 3000000,
+        "discount_price": 2790000,
+        "category": ["کتانی", "اسیکس", "یونیسکس"]
+      },
+      {
+        "id": 16,
+        "code": "NK-AJ1-016",
+        "name": "کتانی نایک Air Jordan 1",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/nike-airjordan1-1.jpg",
+          "https://example.com/images/nike-airjordan1-2.jpg",
+          "https://example.com/images/nike-airjordan1-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42, 43],
+        "colors": ["قرمز", "سفید", "مشکی"],
+        "stock": 5,
+        "material_upper": "چرم طبیعی",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 5900000,
+        "discount_price": 5590000,
+        "category": ["کتانی", "نایک", "مردانه"]
+      },
+      {
+        "id": 17,
+        "code": "AD-SS-017",
+        "name": "کتانی آدیداس Superstar",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/adidas-superstar-1.jpg",
+          "https://example.com/images/adidas-superstar-2.jpg",
+          "https://example.com/images/adidas-superstar-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41, 42],
+        "colors": ["سفید", "مشکی", "طلایی"],
+        "stock": 19,
+        "material_upper": "چرم مصنوعی",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 2800000,
+        "discount_price": 2550000,
+        "category": ["کتانی", "آدیداس", "یونیسکس"]
+      },
+      {
+        "id": 18,
+        "code": "PM-CALI-018",
+        "name": "کتانی پوما Cali",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/puma-cali-1.jpg",
+          "https://example.com/images/puma-cali-2.jpg",
+          "https://example.com/images/puma-cali-3.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41],
+        "colors": ["سفید", "مشکی", "قرمز"],
+        "stock": 12,
+        "material_upper": "چرم مصنوعی",
+        "material_outsole": "لاستیک",
+        "price": 2600000,
+        "discount_price": 2390000,
+        "category": ["کتانی", "پوما", "زنانه"]
+      },
+      {
+        "id": 19,
+        "code": "RB-NX1-019",
+        "name": "کتانی ریباک Nano X1",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "https://example.com/images/reebok-nanox1-1.jpg",
+          "https://example.com/images/reebok-nanox1-2.jpg",
+          "https://example.com/images/reebok-nanox1-3.jpg"
+        ],
+        "sizes": [38, 39, 40, 41, 42],
+        "colors": ["سفید", "مشکی", "آبی"],
+        "stock": 10,
+        "material_upper": "چرم و مش",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 3500000,
+        "discount_price": 3250000,
+        "category": ["کتانی", "ریباک", "ورزشی"]
+      },
+      {
+        "id": 20,
+        "code": "NB-327-020",
+        "name": "کتانی نیوبالانس 327",
+        "main_image": "/images/adidas-ultraboost22.jpg",
+        "additional_images": [
+          "/images/adidas-ultraboost22.jpg",
+          "/images/adidas-ultraboost21.jpg",
+          "/images/adidas-ultraboost20.jpg"
+        ],
+        "sizes": [36, 37, 38, 39, 40, 41, 42],
+        "colors": ["خاکستری", "سفید", "مشکی"],
+        "stock": 14,
+        "material_upper": "چرم و مش",
+        "material_outsole": "لاستیک مقاوم",
+        "price": 3300000,
+        "discount_price": 3090000,
+        "category": ["کتانی", "نیو بالانس", "یونیسکس"]
+      }
+    ]
+  
+  
